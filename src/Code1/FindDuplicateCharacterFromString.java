@@ -20,7 +20,7 @@ public class FindDuplicateCharacterFromString {
 
 			if (entry.getValue() > 1) {
 				System.out.println("First non repeting char: " + entry.getKey() + " " + entry.getValue());
-				 break;
+			//	 break;
 			}
 
 		}

@@ -11,7 +11,5 @@ public class AllPossibleSubStringfromWord {
 				System.out.println(str.substring(i, j));
 			}
 		}
-
 	}
-
 }
